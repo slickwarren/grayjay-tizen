@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grayjay</title>
+    <style>
+        html, body { margin: 0; height: 100%; background: #141414; color: #fff; font-family: sans-serif; }
+        main { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; }
+        img { width: 160px; height: 160px; }
+        #status { font-size: 32px; text-align: center; max-width: 70%; }
+        #hint { font-size: 22px; color: #aaa; }
+        button { font-size: 28px; padding: 16px 48px; border-radius: 8px; border: 3px solid #fff; background: #222; color: #fff; }
+        button:focus { background: #0182e7; outline: none; }
+        [hidden] { display: none !important; }
+    </style>
+</head>
+<body>
+    <main>
+        <img src="icon.png" alt="">
+        <div id="status">Connecting…</div>
+        <button id="retry" hidden>Retry</button>
+        <div id="hint" hidden>Press Back to exit</div>
+    </main>
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

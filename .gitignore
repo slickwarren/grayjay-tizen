@@ -1,0 +1,5 @@
+# Holds the server URL and its access token
+config.js
+server.env
+*.wgt
+.buildResult/
