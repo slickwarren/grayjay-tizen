@@ -6,9 +6,10 @@ A small Tizen web app that opens the web UI of a Grayjay server, in the same way
 Jellyfin. Plugins, sign-ins, YouTube stream handling and the media proxy all run on the server; the TV
 only renders the UI and plays DASH through the browser.
 
-Needs the `tizen-server-mode` branch of the Grayjay.Desktop fork running with `--server`
-(see `server/Dockerfile` there). That branch adds token pairing, fixes the WebSocket host, maps the
-remote's Back and media keys, and serves remote players through a fixed-port media proxy (11339).
+Needs a Grayjay server built and deployed with [grayjay-server](https://github.com/slickwarren/grayjay-server),
+which patches FUTO's Grayjay Desktop and runs it with `--server`. The patches add token pairing, fix the
+WebSocket host, serve remote players through a fixed-port media proxy (11339), and make the UI work
+with a TV remote (D-pad, Back, media keys, the on-screen keyboard and the player controls).
 
 ## Build and install
 
@@ -24,5 +25,5 @@ use the server, so treat the .wgt like a password and rebuild after rotating the
 ## On the TV
 
 - Arrows and Enter move around the UI and select (the server runs with `--input-source=keyboard`).
-- Back goes back (the fork maps it to Escape). Use Home to leave the app.
+- Back goes back (the server's patches map it to Escape). Use Home to leave the app.
 - Play/Pause, Fast-forward and Rewind on the remote map to the player's Space, L and J keys.
