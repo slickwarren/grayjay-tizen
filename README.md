@@ -27,3 +27,10 @@ use the server, so treat the .wgt like a password and rebuild after rotating the
 - Arrows and Enter move around the UI and select (the server runs with `--input-source=keyboard`).
 - Back goes back (the server's patches map it to Escape). Use Home to leave the app.
 - Play/Pause, Fast-forward and Rewind on the remote map to the player's Space, L and J keys.
+
+## License
+
+`icon.png` is Grayjay's icon, © FUTO Holdings, Inc., copied unchanged from upstream's
+`Grayjay.Desktop.CEF/grayjay.png`. It is under the Source First License 1.1, and
+[`GRAYJAY-LICENSE.md`](GRAYJAY-LICENSE.md) is a copy of those terms. The license asks that they travel
+with any part of the software, so `build.sh` packs that file into `Grayjay.wgt` next to the icon.
