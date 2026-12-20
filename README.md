@@ -61,6 +61,10 @@ use the server, so treat the .wgt like a password and rebuild after rotating the
 
 ## On the TV
 
+- Each time it starts, Grayjay shows tips for the remote: how to get the mini player back to full screen,
+  the keys during a video, syncing with your phone, and captions. Tick **Don't show these tips when Grayjay
+  starts** to stop them. **Settings**, then **TV Tips**, shows them again. They need a server built with
+  grayjay-server's patch 0013.
 - Arrows and Enter move around the UI and select (the server runs with `--input-source=keyboard`).
 - Back goes back (the server's patches map it to Escape). Use Home to leave the app.
 - Play/Pause, Fast-forward and Rewind on the remote map to the player's Space, L and J keys.
