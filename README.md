@@ -64,6 +64,9 @@ use the server, so treat the .wgt like a password and rebuild after rotating the
 - Arrows and Enter move around the UI and select (the server runs with `--input-source=keyboard`).
 - Back goes back (the server's patches map it to Escape). Use Home to leave the app.
 - Play/Pause, Fast-forward and Rewind on the remote map to the player's Space, L and J keys.
+- To have captions on for every video, turn on **Captions by Default** under **Settings**, then **Player**.
+  **Caption Size**, just below it, makes them larger (on a big TV, try 200% first).
+  They need a server built with grayjay-server's patches 0009 and 0010.
 
 ## License
 
